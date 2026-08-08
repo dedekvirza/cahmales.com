@@ -1,0 +1,77 @@
+{
+  "category": "surat_keputusan",
+  "slug": "sk-rw",
+  "name": "SK Pengurus RW",
+  "description": "Generator SURAT KEPUTUSAN otomatis dengan AI. Bahasa Indonesia baku, format siap pakai.",
+  "fields": [
+    {
+      "key": "nomor_surat",
+      "label": "Nomor Surat",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "tentang",
+      "label": "Tentang",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "menimbang",
+      "label": "Menimbang",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "mengingat",
+      "label": "Mengingat",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "memperhatikan",
+      "label": "Memperhatikan",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "dictum_ketua",
+      "label": "Dictum Ketua",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "dictum_anggota",
+      "label": "Dictum Anggota",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "tanggal",
+      "label": "Tanggal",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "nama_ketua",
+      "label": "Nama Ketua",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "ttd_ketua",
+      "label": "Ttd Ketua",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "template_html": "<div style=\"font-family: 'Times New Roman', serif; font-size: 12pt; line-height: 1.5;\"><h1 style=\"text-align: center; text-decoration: underline;\">SURAT KEPUTUSAN</h1><p style=\"text-align: center;\">Nomor: {{nomor_surat}}</p>{{ai_body}}<p style=\"text-align: right; margin-top: 36px;\">{{tanggal}}<br/>{{jabatan}}<br/><br/><br/><strong>{{nama_penandatangan}}</strong></p></div>",
+  "ai_prompt_template": "surat_keputusan.body",
+  "seo_title": "Buat SURAT KEPUTUSAN Online - Format Resmi",
+  "seo_description": "Generator SURAT KEPUTUSAN otomatis. Format resmi bahasa Indonesia baku.",
+  "seo_keywords": [
+    "sk-rw",
+    "contoh sk-rw",
+    "format sk-rw"
+  ]
+}

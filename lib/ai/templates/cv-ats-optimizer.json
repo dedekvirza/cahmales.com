@@ -1,0 +1,41 @@
+{
+  "category": "cv_ats_optimizer",
+  "slug": "cv-ats-optimizer",
+  "name": "CV ATS Optimizer Pro",
+  "description": "Upload CV, masukkan form lengkap & job description. Dapatkan ATS score detail + CV teroptimasi untuk lolos sistem ATS.",
+  "fields": [
+    { "key": "full_name", "label": "Nama Lengkap", "type": "text", "required": true },
+    { "key": "email", "label": "Email", "type": "email", "required": true },
+    { "key": "phone", "label": "No. Telepon", "type": "tel", "required": true },
+    { "key": "location", "label": "Domisili", "type": "text", "required": true },
+    { "key": "linkedin", "label": "LinkedIn URL", "type": "url", "required": false },
+    { "key": "portfolio", "label": "Portfolio URL", "type": "url", "required": false },
+    { "key": "summary", "label": "Professional Summary", "type": "textarea", "required": false },
+    { "key": "experience", "label": "Pengalaman Kerja", "type": "repeater", "fields": [
+      { "key": "position", "label": "Posisi", "type": "text" },
+      { "key": "company", "label": "Perusahaan", "type": "text" },
+      { "key": "start_date", "label": "Mulai", "type": "date" },
+      { "key": "end_date", "label": "Selesai", "type": "date" },
+      { "key": "description", "label": "Deskripsi", "type": "textarea" }
+    ] },
+    { "key": "education", "label": "Pendidikan", "type": "repeater", "fields": [
+      { "key": "degree", "label": "Jenjang", "type": "select", "options": ["SMA/SMK","D3","D4","S1","S2","S3"] },
+      { "key": "institution", "label": "Institusi", "type": "text" },
+      { "key": "major", "label": "Jurusan", "type": "text" },
+      { "key": "year", "label": "Tahun Lulus", "type": "number" }
+    ] },
+    { "key": "skills", "label": "Keahlian", "type": "chips", "required": true },
+    { "key": "certifications", "label": "Sertifikasi", "type": "repeater", "fields": [
+      { "key": "name", "label": "Nama", "type": "text" },
+      { "key": "issuer", "label": "Penerbit", "type": "text" },
+      { "key": "year", "label": "Tahun", "type": "number" }
+    ] },
+    { "key": "target_position", "label": "Posisi yang Dilamar", "type": "text", "required": true },
+    { "key": "job_description", "label": "Deskripsi Lowongan (paste)", "type": "textarea", "required": true },
+    { "key": "cv_file", "label": "Upload CV (opsional)", "type": "file", "accept": ".pdf,.docx,.txt", "required": false }
+  ],
+  "ai_prompt_template": "cv-ats-optimizer.analyze",
+  "seo_title": "CV ATS Optimizer Pro - Lolos Sistem ATS dengan Skor Detail | Cahmales",
+  "seo_description": "Upload CV + form lengkap + job description. Dapatkan ATS score 0-100 + CV teroptimasi untuk lolos screening ATS.",
+  "seo_keywords": ["cv ats", "ats score", "cv optimizer", "cv lolos ats", "ats friendly cv"]
+}

@@ -1,0 +1,1 @@
+export { DOKUMEN_RESMI_BODY as BERITA_ACARA_BODY } from './dokumen-resmi';

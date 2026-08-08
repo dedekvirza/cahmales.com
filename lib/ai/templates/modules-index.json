@@ -1,0 +1,104 @@
+{
+  "modules": {
+    "surat_lamaran": {
+      "name": "Surat Lamaran Kerja",
+      "slug": "surat-lamaran-kerja",
+      "templates": [
+        { "slug": "surat-lamaran-kerja", "name": "Surat Lamaran Kerja (Umum)" }
+      ]
+    },
+    "cv_ats": {
+      "name": "CV ATS Optimizer",
+      "slug": "cv-ats",
+      "templates": [
+        { "slug": "cv-ats", "name": "CV ATS Optimizer" }
+      ]
+    },
+    "surat_keputusan": {
+      "name": "Surat Keputusan (SK)",
+      "slug": "surat-keputusan-sk",
+      "templates": [
+        { "slug": "sk-rt", "name": "SK Pengurus RT", "fields": ["nomor_surat", "tentang", "menimbang", "mengingat", "memperhatikan", "dictum_ketua", "dictum_anggota", "tanggal", "nama_ketua", "ttd_ketua"] },
+        { "slug": "sk-rw", "name": "SK Pengurus RW", "fields": ["nomor_surat", "tentang", "menimbang", "mengingat", "memperhatikan", "dictum_ketua", "dictum_anggota", "tanggal", "nama_ketua", "ttd_ketua"] },
+        { "slug": "sk-panitia-acara", "name": "SK Panitia Acara", "fields": ["nomor_surat", "nama_acara", "tanggal_acara", "menimbang", "mengingat", "memperhatikan", "susunan_panitia", "tanggal", "ttd_ketua", "ttd_sekretaris"] },
+        { "slug": "sk-organisasi", "name": "SK Organisasi", "fields": ["nomor_surat", "nama_organisasi", "tentang", "menimbang", "mengingat", "memperhatikan", "dictum_ketua", "dictum_anggota", "periode", "tanggal", "ttd_ketua"] },
+        { "slug": "sk-yayasan", "name": "SK Yayasan", "fields": ["nomor_surat", "nama_yayasan", "tentang", "menimbang", "mengingat", "memperhatikan", "dictum_pengurus", "tanggal", "ttd_ketua", "ttd_sekretaris", "ttd_bendahara"] }
+      ]
+    },
+    "surat_keterangan": {
+      "name": "Surat Keterangan",
+      "slug": "surat-keterangan",
+      "templates": [
+        "keterangan-kerja",
+        "keterangan-aktif-kuliah",
+        "keterangan-domisili",
+        "keterangan-belum-menikah",
+        "keterangan-penghasilan-orang-tua",
+        "keterangan-catatan-kriminal",
+        "keterangan-sehat",
+        "keterangan-usaha",
+        "keterangan-pindah",
+        "keterangan-kelahiran"
+      ]
+    },
+    "surat_izin": {
+      "name": "Surat Izin",
+      "slug": "surat-izin",
+      "templates": [
+        "izin-tidak-masuk-kerja",
+        "izin-cuti",
+        "izin-acara-keluarga",
+        "izin-usaha",
+        "izin-penelitian",
+        "izin-kunjungan",
+        "izin-magang"
+      ]
+    },
+    "surat_perjanjian": {
+      "name": "Surat Perjanjian",
+      "slug": "surat-perjanjian",
+      "templates": [
+        "perjanjian-kontrak-kerja",
+        "perjanjian-sewa-menyewa",
+        "perjanjian-utang-piutang",
+        "perjanjian-jual-beli",
+        "perjanjian-kerjasama",
+        "perjanjian-mou"
+      ]
+    },
+    "surat_kuasa": {
+      "name": "Surat Kuasa",
+      "slug": "surat-kuasa",
+      "templates": [
+        "kuasa-khusus",
+        "kuasa-umum",
+        "kuasa-perbankan",
+        "kuasa-pengacara",
+        "kuasa-pengambilan-dokumen"
+      ]
+    },
+    "berita_acara": {
+      "name": "Berita Acara",
+      "slug": "berita-acara",
+      "templates": [
+        "ba-serah-terima",
+        "ba-rapat",
+        "ba-kejadian",
+        "ba-pelanggaran",
+        "ba-stock-opname",
+        "ba-pemusnahan"
+      ]
+    },
+    "surat_tugas": {
+      "name": "Surat Tugas",
+      "slug": "surat-tugas",
+      "templates": [
+        "tugas-dinas",
+        "tugas-perjalanan-dinas",
+        "tugas-penelitian",
+        "tugas-pengawasan",
+        "tugas-pelatihan"
+      ]
+    }
+  }
+}

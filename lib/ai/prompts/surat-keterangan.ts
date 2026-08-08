@@ -1,0 +1,1 @@
+export { DOKUMEN_RESMI_BODY as SURAT_KETERANGAN_BODY } from './dokumen-resmi';

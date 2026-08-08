@@ -1,0 +1,50 @@
+{
+  "category": "surat_keterangan",
+  "slug": "surat-keterangan",
+  "name": "surat-keterangan",
+  "description": "Generator SURAT KETERANGAN otomatis dengan AI. Bahasa Indonesia baku, format siap pakai.",
+  "fields": [
+    {
+      "key": "nomor_surat",
+      "label": "Nomor Surat",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "tanggal",
+      "label": "Tanggal",
+      "type": "date",
+      "required": true
+    },
+    {
+      "key": "perihal",
+      "label": "Perihal / Jenis Keterangan",
+      "type": "select",
+      "options": ["Kerja", "Domisili", "Aktif Kuliah", "Belum Menikah", "Penghasilan Orang Tua", "Sehat", "Catatan Kriminal", "Pindah", "Kelahiran"],
+      "required": true
+    },
+    {
+      "key": "nama_penerima",
+      "label": "Nama Penerima Keterangan",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "nama_penandatangan",
+      "label": "Nama Penandatangan",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "jabatan",
+      "label": "Jabatan",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "template_html": "<div style=\"font-family: 'Times New Roman', serif; font-size: 12pt; line-height: 1.5;\"><h1 style=\"text-align: center; text-decoration: underline;\">SURAT KETERANGAN</h1><p style=\"text-align: center;\">Nomor: {{nomor_surat}}</p><p>Yang bertanda tangan di bawah ini:</p><p><strong>Nama:</strong> {{nama_penandatangan}}<br/><strong>Jabatan:</strong> {{jabatan}}</p><p>Menerangkan bahwa:</p><p><strong>Nama:</strong> {{nama_penerima}}</p>{{ai_body}}<p style=\"text-align: right; margin-top: 36px;\">{{tanggal}}<br/>{{jabatan}}<br/><br/><br/><strong>{{nama_penandatangan}}</strong></p></div>",
+  "ai_prompt_template": "surat_keterangan.body",
+  "seo_title": "Buat SURAT KETERANGAN Online - Format Resmi",
+  "seo_description": "Generator SURAT KETERANGAN otomatis. Format resmi bahasa Indonesia baku untuk kerja, domisili, kuliah.",
+  "seo_keywords": ["surat-keterangan", "keterangan-kerja", "keterangan-domisili", "format keterangan"]
+}

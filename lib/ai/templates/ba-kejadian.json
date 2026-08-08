@@ -1,0 +1,47 @@
+{
+  "category": "berita_acara",
+  "slug": "ba-kejadian",
+  "name": "ba-kejadian",
+  "description": "Generator BERITA ACARA otomatis dengan AI. Bahasa Indonesia baku, format siap pakai.",
+  "fields": [
+    {
+      "key": "nomor_surat",
+      "label": "Nomor Surat",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "tanggal",
+      "label": "Tanggal",
+      "type": "date",
+      "required": true
+    },
+    {
+      "key": "perihal",
+      "label": "Perihal",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "nama_penandatangan",
+      "label": "Nama Penandatangan",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "jabatan",
+      "label": "Jabatan",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "template_html": "<div style=\"font-family: 'Times New Roman', serif; font-size: 12pt; line-height: 1.5;\"><h1 style=\"text-align: center; text-decoration: underline;\">BERITA ACARA</h1><p style=\"text-align: center;\">Nomor: {{nomor_surat}}</p>{{ai_body}}<p style=\"text-align: right; margin-top: 36px;\">{{tanggal}}<br/>{{jabatan}}<br/><br/><br/><strong>{{nama_penandatangan}}</strong></p></div>",
+  "ai_prompt_template": "berita_acara.body",
+  "seo_title": "Buat BERITA ACARA Online - Format Resmi",
+  "seo_description": "Generator BERITA ACARA otomatis. Format resmi bahasa Indonesia baku.",
+  "seo_keywords": [
+    "ba-kejadian",
+    "contoh ba-kejadian",
+    "format ba-kejadian"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "category": "surat_keputusan",
+  "slug": "sk-rt",
+  "name": "SK Pengurus RT",
+  "description": "Surat keputusan untuk pengangkatan pengurus RT. Bahasa Indonesia baku, format resmi.",
+  "fields": [
+    { "key": "nomor_surat", "label": "Nomor Surat", "type": "text", "required": true },
+    { "key": "tentang", "label": "Tentang", "type": "text", "required": true },
+    { "key": "menimbang", "label": "Menimbang (poin a, b, c)", "type": "textarea", "required": true },
+    { "key": "mengingat", "label": "Mengingat (poin 1, 2, 3)", "type": "textarea", "required": true },
+    { "key": "memperhatikan", "label": "Memperhatikan", "type": "textarea", "required": false },
+    { "key": "dictum_ketua", "label": "Diktum (Ketua)", "type": "textarea", "required": true },
+    { "key": "dictum_anggota", "label": "Diktum (Anggota)", "type": "textarea", "required": false },
+    { "key": "tanggal", "label": "Tanggal", "type": "date", "required": true },
+    { "key": "nama_ketua", "label": "Nama Ketua", "type": "text", "required": true },
+    { "key": "ttd_ketua", "label": "Tanda Tangan (nama)", "type": "text", "required": true }
+  ],
+  "template_html": "<div style=\"font-family: 'Times New Roman', serif; font-size: 12pt; line-height: 1.5;\"><h1 style=\"text-align: center; text-decoration: underline;\">SURAT KEPUTUSAN</h1><p style=\"text-align: center;\">Nomor: {{nomor_surat}}</p><p style=\"text-align: center;\">Tentang: <strong>{{tentang}}</strong></p>{{ai_body}}<p style=\"text-align: right; margin-top: 36px;\">{{tanggal}}<br/>Ketua,<br/><br/><br/><strong>{{ttd_ketua}}</strong></p></div>",
+  "ai_prompt_template": "surat-keputusan.body",
+  "seo_title": "Buat Surat Keputusan RT Online - Format Resmi",
+  "seo_description": "Generate SK pengurus RT resmi dalam bahasa Indonesia baku. Gratis, export PDF & DOCX.",
+  "seo_keywords": ["sk rt", "surat keputusan rt", "contoh sk rt"]
+}

@@ -1,0 +1,47 @@
+{
+  "category": "surat_izin",
+  "slug": "izin-tidak-masuk-kerja",
+  "name": "izin-tidak-masuk-kerja",
+  "description": "Generator SURAT IZIN otomatis dengan AI. Bahasa Indonesia baku, format siap pakai.",
+  "fields": [
+    {
+      "key": "nomor_surat",
+      "label": "Nomor Surat",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "tanggal",
+      "label": "Tanggal",
+      "type": "date",
+      "required": true
+    },
+    {
+      "key": "perihal",
+      "label": "Perihal",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "nama_penandatangan",
+      "label": "Nama Penandatangan",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "jabatan",
+      "label": "Jabatan",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "template_html": "<div style=\"font-family: 'Times New Roman', serif; font-size: 12pt; line-height: 1.5;\"><h1 style=\"text-align: center; text-decoration: underline;\">SURAT IZIN</h1><p style=\"text-align: center;\">Nomor: {{nomor_surat}}</p>{{ai_body}}<p style=\"text-align: right; margin-top: 36px;\">{{tanggal}}<br/>{{jabatan}}<br/><br/><br/><strong>{{nama_penandatangan}}</strong></p></div>",
+  "ai_prompt_template": "surat_izin.body",
+  "seo_title": "Buat SURAT IZIN Online - Format Resmi",
+  "seo_description": "Generator SURAT IZIN otomatis. Format resmi bahasa Indonesia baku.",
+  "seo_keywords": [
+    "izin-tidak-masuk-kerja",
+    "contoh izin-tidak-masuk-kerja",
+    "format izin-tidak-masuk-kerja"
+  ]
+}

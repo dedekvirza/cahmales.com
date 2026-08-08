@@ -1,0 +1,38 @@
+# dependencies
+node_modules/
+
+# next.js build
+.next/
+out/
+
+# env (secrets)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# debug/logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# temp/test files
+/tmp/
+*.png
+*.bak
+gradient-before.png
+smoke_test.sh
+seed-test-user.ts
+generate-token.js
+inspect-gradient.js
+final-verification.sh
+LAPORAN-EKSEKUSI.md

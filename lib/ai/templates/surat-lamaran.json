@@ -1,0 +1,29 @@
+{
+  "category": "surat_lamaran",
+  "slug": "surat-lamaran-kerja",
+  "name": "Surat Lamaran Kerja",
+  "description": "Buat surat lamaran kerja profesional dengan AI yang disesuaikan dengan posisi dan perusahaan target.",
+  "fields": [
+    { "key": "nama_lengkap", "label": "Nama Lengkap", "type": "text", "required": true },
+    { "key": "tempat_lahir", "label": "Tempat Lahir", "type": "text", "required": true },
+    { "key": "tanggal_lahir", "label": "Tanggal Lahir", "type": "date", "required": true },
+    { "key": "jenis_kelamin", "label": "Jenis Kelamin", "type": "radio", "options": ["Laki-laki", "Perempuan"], "required": true },
+    { "key": "alamat", "label": "Alamat Lengkap", "type": "textarea", "required": true },
+    { "key": "no_telp", "label": "No. Telepon", "type": "tel", "required": true },
+    { "key": "email", "label": "Email", "type": "email", "required": true },
+    { "key": "pendidikan_terakhir", "label": "Pendidikan Terakhir", "type": "select", "options": ["SMA/SMK", "D3", "D4/S1", "S2", "S3"], "required": true },
+    { "key": "jurusan", "label": "Jurusan", "type": "text", "required": false },
+    { "key": "pengalaman_singkat", "label": "Pengalaman Singkat", "type": "textarea", "placeholder": "Ceritakan pengalaman kerja/magang/organisasi secara singkat", "required": false },
+    { "key": "skill", "label": "Keahlian Utama", "type": "chips", "placeholder": "Contoh: Microsoft Office, Photoshop, Public Speaking", "required": true },
+    { "key": "nama_perusahaan", "label": "Nama Perusahaan", "type": "text", "required": true },
+    { "key": "posisi", "label": "Posisi yang Dilamar", "type": "text", "required": true },
+    { "key": "sumber_info", "label": "Sumber Info Lowongan", "type": "select", "options": ["Jobstreet", "LinkedIn", "Instagram", "Website Perusahaan", "Teman/Kerabat", "Lainnya"], "required": false },
+    { "key": "tone", "label": "Gaya Bahasa", "type": "radio", "options": ["Formal Profesional", "Semi Formal Modern", "Kreatif"], "default": "Formal Profesional" },
+    { "key": "lampiran", "label": "Lampiran", "type": "chips", "default": ["Fotocopy Ijazah", "Fotocopy SKHUN", "Daftar Riwayat Hidup", "Pas Foto 3x4", "Fotocopy KTP", "Fotocopy Sertifikat"] }
+  ],
+  "template_html": "<div style='font-family: \"Times New Roman\", serif; font-size: 12pt; line-height: 1.5;'>\n  <div style='text-align: right; margin-bottom: 24px;'><p>{{tempat_lahir}}, {{tanggal_surat}}</p></div>\n  <div style='margin-bottom: 16px;'><p>Kepada Yth.<br/>Bapak/Ibu HRD<br/><strong>{{nama_perusahaan}}</strong><br/>di Tempat</p></div>\n  <div style='margin-bottom: 16px;'><p>Perihal: <strong>Lamaran Pekerjaan sebagai {{posisi}}</strong></p></div>\n  <div style='margin-bottom: 12px;'><p>Dengan hormat,</p></div>\n  <div style='margin-bottom: 12px; text-align: justify;'>\n    <p>Yang bertanda tangan di bawah ini:</p>\n    <table style='margin: 8px 0 12px 24px;'>\n      <tr><td style='padding: 1px 12px 1px 0;'>Nama</td><td>: {{nama_lengkap}}</td></tr>\n      <tr><td>Tempat/Tgl Lahir</td><td>: {{tempat_lahir}}, {{tanggal_lahir}}</td></tr>\n      <tr><td>Jenis Kelamin</td><td>: {{jenis_kelamin}}</td></tr>\n      <tr><td>Alamat</td><td>: {{alamat}}</td></tr>\n      <tr><td>No. Telepon</td><td>: {{no_telp}}</td></tr>\n      <tr><td>Email</td><td>: {{email}}</td></tr>\n      <tr><td>Pendidikan Terakhir</td><td>: {{pendidikan_terakhir}} {{jurusan}}</td></tr>\n    </table>\n  </div>\n  <div style='margin-bottom: 12px; text-align: justify;'><p>{{ai_body}}</p></div>\n  <div style='margin-bottom: 12px;'>\n    <p>Sebagai bahan pertimbangan, bersama surat ini saya lampirkan:</p>\n    <ol style='margin-left: 24px;'>{{lampiran_list}}</ol>\n  </div>\n  <div style='margin-bottom: 24px; text-align: justify;'>\n    <p>Demikian surat lamaran ini saya buat dengan sesungguhnya. Besar harapan saya untuk dapat diberi kesempatan mengikuti tahapan seleksi di {{nama_perusahaan}}. Atas perhatian Bapak/Ibu, saya ucapkan terima kasih.</p>\n  </div>\n  <div style='text-align: right; margin-top: 24px;'>\n    <p>Hormat saya,</p>\n    <p style='margin-top: 64px;'><strong>{{nama_lengkap}}</strong></p>\n  </div>\n</div>",
+  "ai_prompt_template": "surat-lamaran.body",
+  "seo_title": "Buat Surat Lamaran Kerja AI Online Gratis - Cahmales",
+  "seo_description": "Generate surat lamaran kerja profesional dalam 30 detik dengan AI. Template untuk fresh graduate, profesional, magang. GRATIS, bisa edit, export PDF & DOCX.",
+  "seo_keywords": ["surat lamaran kerja", "contoh surat lamaran", "buat surat lamaran online", "surat lamaran kerja AI"]
+}

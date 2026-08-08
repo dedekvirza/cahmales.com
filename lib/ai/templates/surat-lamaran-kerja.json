@@ -1,0 +1,120 @@
+{
+  "category": "surat_lamaran",
+  "slug": "surat-lamaran-kerja",
+  "name": "Surat Lamaran Kerja",
+  "description": "Generator Surat Lamaran Kerja otomatis dengan AI. Bahasa Indonesia profesional, format resmi, siap kirim ke perusahaan.",
+  "fields": [
+    {
+      "key": "nama_lengkap",
+      "label": "Nama Lengkap",
+      "type": "text",
+      "required": true,
+      "placeholder": "Contoh: Budi Santoso"
+    },
+    {
+      "key": "tanggal_lahir",
+      "label": "Tanggal Lahir",
+      "type": "date",
+      "required": false
+    },
+    {
+      "key": "alamat",
+      "label": "Alamat Lengkap",
+      "type": "textarea",
+      "required": false,
+      "placeholder": "Jl. Contoh No. 123, Jakarta Pusat"
+    },
+    {
+      "key": "no_telp",
+      "label": "Nomor Telepon",
+      "type": "tel",
+      "required": false
+    },
+    {
+      "key": "email",
+      "label": "Email",
+      "type": "email",
+      "required": true,
+      "placeholder": "email@example.com"
+    },
+    {
+      "key": "posisi",
+      "label": "Posisi yang Dilamar",
+      "type": "text",
+      "required": true,
+      "placeholder": "Contoh: Software Engineer, Marketing Manager"
+    },
+    {
+      "key": "nama_perusahaan",
+      "label": "Nama Perusahaan",
+      "type": "text",
+      "required": true,
+      "placeholder": "Contoh: PT Maju Jaya Indonesia"
+    },
+    {
+      "key": "pendidikan_terakhir",
+      "label": "Pendidikan Terakhir",
+      "type": "select",
+      "required": true,
+      "options": [
+        "SMA/SMK",
+        "Diploma (D3)",
+        "Sarjana (S1)",
+        "Magister (S2)",
+        "Doktor (S3)"
+      ]
+    },
+    {
+      "key": "jurusan",
+      "label": "Jurusan/Program Studi",
+      "type": "text",
+      "required": false,
+      "placeholder": "Contoh: Teknik Informatika, Manajemen Bisnis"
+    },
+    {
+      "key": "pengalaman_singkat",
+      "label": "Pengalaman Kerja (singkat)",
+      "type": "textarea",
+      "required": false,
+      "placeholder": "Contoh: 2 tahun di bidang IT support, 1 tahun sebagai admin"
+    },
+    {
+      "key": "skill",
+      "label": "Keahlian/Skill Utama",
+      "type": "chips",
+      "required": true,
+      "placeholder": "Contoh: JavaScript, React, Project Management (pisahkan dengan koma)"
+    },
+    {
+      "key": "tone",
+      "label": "Gaya Bahasa",
+      "type": "radio",
+      "required": true,
+      "options": [
+        "Formal Profesional",
+        "Semi Formal Modern",
+        "Kreatif"
+      ],
+      "default": "Formal Profesional"
+    },
+    {
+      "key": "lampiran",
+      "label": "Lampiran (opsional)",
+      "type": "text",
+      "required": false,
+      "placeholder": "Contoh: CV, Sertifikat, Portfolio (pisahkan dengan koma)"
+    }
+  ],
+  "template_html": "<div style='font-family: Times New Roman, serif; font-size: 12pt; line-height: 1.5; max-width: 800px; margin: 0 auto; padding: 2rem;'><p>{{nama_lengkap}}<br/>{{alamat}}<br/>{{no_telp}} | {{email}}</p><p style='margin-top: 1.5rem;'>{{tanggal_surat}}</p><p><strong>{{nama_perusahaan}}</strong><br/>Kepada Yth. Bagian Personalia</p><p style='margin-top: 1.5rem;'><strong>Perihal: Lamaran Pekerjaan - {{posisi}}</strong></p><p style='margin-top: 1.5rem;'>Dengan hormat,</p>{{ai_body}}<p style='margin-top: 1.5rem;'>Demikian surat lamaran ini saya sampaikan. Atas perhatian dan kesempatan yang diberikan, saya ucapkan terima kasih.</p><p style='margin-top: 2rem;'>Hormat saya,</p><p style='margin-top: 3rem; border-top: 1px solid #000; display: inline-block; padding-top: 0.5rem;'><strong>{{nama_lengkap}}</strong></p>{{lampiran_list}}</div>",
+  "ai_prompt_template": "surat_lamaran.body",
+  "seo_title": "Buat Surat Lamaran Kerja Online - AI Generator Gratis",
+  "seo_description": "Generator Surat Lamaran Kerja otomatis dengan AI. Buat surat lamaran profesional dalam hitungan detik. Format resmi, bahasa Indonesia baku.",
+  "seo_keywords": [
+    "surat lamaran kerja",
+    "contoh surat lamaran kerja",
+    "template surat lamaran",
+    "cara membuat surat lamaran",
+    "surat lamaran profesional",
+    "format surat lamaran yang benar"
+  ]
+}

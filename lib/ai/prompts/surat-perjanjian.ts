@@ -1,0 +1,1 @@
+export { DOKUMEN_RESMI_BODY as SURAT_PERJANJIAN_BODY } from './dokumen-resmi';
